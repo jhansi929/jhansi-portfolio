@@ -1,0 +1,71 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+#hero p {
+    font-size: 18px;
+}
+
+/* Section Styling */
+section {
+    background: white;
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #1e3c72;
+    border-bottom: 2px solid #1e3c72;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h3 {
+    margin-top: 15px;
+    color: #2a5298;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+/* Contact Section */
+#contact {
+    text-align: center;
+}
+
+/* Hover Effect */
+section:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
