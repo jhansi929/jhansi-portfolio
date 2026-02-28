@@ -1,11 +1,11 @@
-/* Reset */
+/* ================= RESET ================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body Styling */
+/* ================= BODY ================= */
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
     line-height: 1.6;
@@ -13,63 +13,7 @@ body {
     color: #333;
 }
 
-/* Hero Section */
-#hero {
-    background: linear-gradient(to right, #1e3c72, #2a5298);
-    color: white;
-    text-align: center;
-    padding: 60px 20px;
-}
-
-#hero h1 {
-    font-size: 36px;
-    margin-bottom: 10px;
-}
-
-#hero p {
-    font-size: 18px;
-}
-
-/* Section Styling */
-section {
-    background: white;
-    margin: 30px auto;
-    padding: 30px;
-    width: 85%;
-    max-width: 900px;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-}
-
-section h2 {
-    margin-bottom: 15px;
-    color: #1e3c72;
-    border-bottom: 2px solid #1e3c72;
-    display: inline-block;
-    padding-bottom: 5px;
-}
-
-h3 {
-    margin-top: 15px;
-    color: #2a5298;
-}
-
-ul {
-    margin-left: 20px;
-    margin-top: 8px;
-}
-
-/* Contact Section */
-#contact {
-    text-align: center;
-}
-
-/* Hover Effect */
-section:hover {
-    transform: translateY(-5px);
-    transition: 0.3s ease;
-}
-/* Navigation Bar */
+/* ================= NAVIGATION ================= */
 nav {
     background: #1e3c72;
     color: white;
@@ -109,7 +53,96 @@ nav {
     color: #ffcc00;
 }
 
-/* Smooth Scroll */
+/* Smooth scroll */
 html {
     scroll-behavior: smooth;
+}
+
+/* ================= HERO ================= */
+#hero {
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#hero p {
+    font-size: 18px;
+}
+
+/* Hero Button */
+.hero-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #ffcc00;
+    color: #1e3c72;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+    background: white;
+}
+
+/* ================= SECTION STYLING ================= */
+section {
+    background: white;
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #1e3c72;
+    border-bottom: 2px solid #1e3c72;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h3 {
+    margin-top: 15px;
+    color: #2a5298;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+/* ================= CONTACT ================= */
+#contact {
+    text-align: center;
+}
+
+/* ================= SCROLL ANIMATION ================= */
+
+/* Hidden state */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+/* Visible when scrolling */
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
 }

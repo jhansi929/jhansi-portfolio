@@ -22,17 +22,18 @@
 </nav>
 
     <!-- Hero Section -->
-    <section id="hero">
+    <section id="hero" class="fade-in">
         <h1>Jhansi Addala</h1>
         <p>B.Tech (CSE - Cybersecurity) | 3rd Year Student</p>
+        <a href="#contact" class="hero-btn">Contact Me</a>
     </section>
 
     <!-- Education Section -->
-    <section id="education">
+    <section id="education" class="fade-in">
         <h2>Education</h2>
         <p><strong>B.Tech (CSE – Cybersecurity)</strong><br>
         Shri Vishnu Engineering College for Women, Bhimavaram<br>
-        GPA: 8.71/10 | 2023–2027</p>
+        GPA: 8.77/10 | 2023–2027</p>
 
         <p><strong>Intermediate</strong><br>
         Sri Chaitanya Junior College, Palakollu<br>
@@ -44,7 +45,7 @@
     </section>
 
     <!-- Skills Section -->
-    <section id="skills">
+    <section id="skills" class="fade-in">
         <h2>Skills</h2>
 
         <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
@@ -56,7 +57,7 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects">
+    <section id="projects" class="fade-in">
         <h2>Projects</h2>
 
         <h3>PhishX</h3>
@@ -85,7 +86,7 @@
     </section>
 
     <!-- Experience Section -->
-    <section id="experience">
+    <section id="experience" class="fade-in">
         <h2>Experience</h2>
 
         <h3>SmartBridge Full Stack Development Internship</h3>
@@ -100,7 +101,7 @@
     </section>
 
     <!-- Certifications Section -->
-    <section id="certifications">
+    <section id="certifications" class="fade-in">
         <h2>Certifications & Achievements</h2>
         <ul>
             <li>Two Phases of Data Structures training at Smart Interviews.</li>
@@ -114,7 +115,7 @@
     </section>
 
     <!-- Leadership Section -->
-    <section id="leadership">
+    <section id="leadership" class="fade-in">
         <h2>Leadership & Community</h2>
 
         <h3>Class Representative</h3>
@@ -129,10 +130,25 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact">
+    <section id="contact" class="fade-in">
         <h2>Contact</h2>
         <p>Email: jhansiaddala5@gmail.com</p>
     </section>
+    <script>
+    const sections = document.querySelectorAll(".fade-in");
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            }
+        });
+    }, { threshold: 0.2 });
+
+    sections.forEach(section => {
+        observer.observe(section);
+    });
+</script>
 
 </body>
 </html>
